@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+kosular/
+onbellek/
+sonuclar/
+data/
+.venv/
+.env
+*.mat
+*.npz
+*.npy
+*.pt
+*.pth
+*.joblib
+*.pyc
+.DS_Store
