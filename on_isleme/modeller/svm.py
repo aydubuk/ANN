@@ -5,16 +5,19 @@ import json
 import time
 from itertools import product
 from pathlib import Path
+
 import joblib
 import numpy as np
 from skimage.feature import hog
+from sklearn.metrics import f1_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
-from sklearn.metrics import f1_score
+
+from on_isleme.augmentation import artirma
 from on_isleme.ayarlar import CIKTI, KATLAR
-from on_isleme.veri import veri, artirma
-from on_isleme.deney import imza
+from on_isleme.modeller.egitim import imza
+from on_isleme.veri import veri
 
 
 def svm_imza():

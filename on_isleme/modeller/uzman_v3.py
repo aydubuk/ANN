@@ -10,11 +10,10 @@ import torch
 import torch.nn.functional as F
 from sklearn.metrics import precision_recall_fscore_support
 
-from .ayarlar import CIKTI, KATLAR, TOHUMLAR, LR, WD, EPOCH, SINIFLAR
-from .deney import CIHAZ, imza, kaydet
-from .kayip import kayip_kur
-from .modeller import model_kur
-from .veri import veri, yukle
+from on_isleme.ayarlar import CIKTI, EPOCH, KATLAR, LR, SINIFLAR, TOHUMLAR, WD
+from on_isleme.modeller.cnn import kayip_kur, model_kur
+from on_isleme.modeller.egitim import CIHAZ, imza, kaydet
+from on_isleme.veri import veri, yukle
 
 KOK = CIKTI.parent / 'v3'
 AD = 'uc_uzman'

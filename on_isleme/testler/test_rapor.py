@@ -1,15 +1,14 @@
 """Rapor testleri yalnızca sentetik tahminlerle çalışır."""
 
 import json
+import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import unittest
 
 import numpy as np
 from sklearn.metrics import f1_score
 
-from on_isleme.rapor import CNN_MODELLERI, _bootstrap_agirliklari, raporla
-
+from on_isleme.degerlendirme.rapor import CNN_MODELLERI, _bootstrap_agirliklari, raporla
 
 KAT1 = (
     (11, "A", 0, 0.01, 1),

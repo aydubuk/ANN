@@ -1,6 +1,8 @@
 import unittest
+
 import torch
-from on_isleme.uzman_v3 import odak_kaybi, kayip_kur
+
+from on_isleme.modeller.uzman_v3 import kayip_kur, odak_kaybi
 
 
 class OdakTesti(unittest.TestCase):

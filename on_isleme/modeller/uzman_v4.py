@@ -5,15 +5,15 @@ import json
 import time
 from pathlib import Path
 
+import numpy as np
 import torch
 from torch.nn import functional as F
-import numpy as np
-from .ayarlar import CIKTI, KATLAR, TOHUMLAR, WD, SINIFLAR
-from .deney import CIHAZ, imza, kaydet
-from .kayip import kayip_kur
-from .modeller import model_kur
-from .uzman_v3 import AD, olc
-from .veri import veri, yukle
+
+from on_isleme.ayarlar import CIKTI, KATLAR, SINIFLAR, TOHUMLAR, WD
+from on_isleme.modeller.cnn import kayip_kur, model_kur
+from on_isleme.modeller.egitim import CIHAZ, imza, kaydet
+from on_isleme.modeller.uzman_v3 import AD, olc
+from on_isleme.veri import veri, yukle
 
 KOK = CIKTI.parent/'v4'
 SINIR, SABIR = 12, 5

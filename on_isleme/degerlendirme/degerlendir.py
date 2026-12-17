@@ -3,18 +3,19 @@ import argparse
 import csv
 import json
 import time
+
 import joblib
 import numpy as np
 import torch
 import torch.nn.functional as F
 from PIL import Image
 
-from on_isleme.ayarlar import CIKTI, PARAMETRE, TOHUMLAR, KATLAR, EPOCH, BATCH
-from on_isleme.deney import imza, CIHAZ
-from on_isleme.modeller import model_kur
-from on_isleme.veri import veri, parca, maske
-from on_isleme.rapor import raporla
-from on_isleme.svm import ozellikler, svm_imza
+from on_isleme.ayarlar import BATCH, CIKTI, EPOCH, KATLAR, PARAMETRE, TOHUMLAR
+from on_isleme.degerlendirme.rapor import raporla
+from on_isleme.modeller.cnn import model_kur
+from on_isleme.modeller.egitim import CIHAZ, imza
+from on_isleme.modeller.svm import ozellikler, svm_imza
+from on_isleme.veri import maske, parca, veri
 
 
 def grad_cam(model, x):

@@ -4,18 +4,30 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+
 import h5py
 import numpy as np
 import torch
 from sklearn.model_selection import StratifiedGroupKFold
-from on_isleme import deney
+
 from on_isleme import veri as veri_modulu
 from on_isleme.ayarlar import BOLME, KATLAR
-from on_isleme.bolme import PARCALAR, beklenen_bolum, bolmeler, denetle, oku
-from on_isleme.egitim import overfit_kaydi
-from on_isleme.veri import maske, oku_mat, parca, veri, yukle
-from on_isleme.degerlendir import kontrol
-from on_isleme.svm import siniflandirici
+from on_isleme.degerlendirme.degerlendir import kontrol
+from on_isleme.modeller import egitim as deney
+from on_isleme.modeller.egitim import overfit_kaydi
+from on_isleme.modeller.svm import siniflandirici
+from on_isleme.veri import (
+    PARCALAR,
+    beklenen_bolum,
+    bolmeler,
+    denetle,
+    maske,
+    oku,
+    oku_mat,
+    parca,
+    veri,
+    yukle,
+)
 
 
 class AkisTesti(unittest.TestCase):

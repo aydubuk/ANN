@@ -6,8 +6,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-from on_isleme.kayip import kayip_kur
-from on_isleme.modeller import cikarim_icin_hazirla, model_kur
+from on_isleme.modeller.cnn import cikarim_icin_hazirla, kayip_kur, model_kur
 
 
 class ModelTesti(unittest.TestCase):

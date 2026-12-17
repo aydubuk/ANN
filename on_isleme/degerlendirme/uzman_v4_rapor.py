@@ -2,10 +2,12 @@
 import argparse
 import csv
 import json
+
 import torch
-from on_isleme.uzman_v4 import KOK, AD, kimlik, SABIR, SINIR, KATLAR, TOHUMLAR
+
+from on_isleme.degerlendirme.uzman_karsilastir import ozet, skorlar
+from on_isleme.modeller.uzman_v4 import AD, KATLAR, KOK, SABIR, SINIR, TOHUMLAR, kimlik
 from on_isleme.veri import veri
-from on_isleme.uzman_karsilastir import skorlar, ozet
 
 
 def kontrol(mod, katlar, tohumlar):

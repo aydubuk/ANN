@@ -1,6 +1,8 @@
 import unittest
+
 import torch
-from on_isleme.uzman_v4 import denge, kontrast, zor_kayip
+
+from on_isleme.modeller.uzman_v4 import denge, kontrast, zor_kayip
 
 
 class SonDeney(unittest.TestCase):

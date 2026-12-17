@@ -6,11 +6,16 @@ import json
 import numpy as np
 import torch
 
-from on_isleme.ayarlar import KATLAR, TOHUMLAR, BATCH, CIKTI
-from on_isleme.uzman_v3 import KOK, AD, kimlik, CIHAZ, model_kur
+from on_isleme.ayarlar import BATCH, CIKTI, KATLAR, TOHUMLAR
+from on_isleme.degerlendirme.rapor import (
+    _bootstrap_agirliklari,
+    _grup_matrisleri,
+    _kat_matrisleri,
+    _metrikler,
+    _sinif_metrikleri,
+)
+from on_isleme.modeller.uzman_v3 import AD, CIHAZ, KOK, kimlik, model_kur
 from on_isleme.veri import veri
-from on_isleme.rapor import (_grup_matrisleri, _kat_matrisleri, _metrikler,
-                           _bootstrap_agirliklari, _sinif_metrikleri)
 
 
 def kontrol(mod, katlar, tohumlar):

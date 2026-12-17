@@ -8,7 +8,6 @@ from pathlib import Path
 
 import numpy as np
 
-
 CNN_MODELLERI = ("sig", "derin", "genis_sig", "uc_uzman", "uc_dal_kontrol")
 MODELLER = (*CNN_MODELLERI, "svm")
 SINIFLAR = ("menenjiyom", "gliom", "hipofiz_tumoru")
